@@ -1,0 +1,21 @@
+### Add a note
+POST http://localhost:5000/api/notes
+Content-Type: application/json
+
+{
+  "title": "My first note",
+  "content": "Saved in a real database!"
+}
+
+### Get all notes
+GET http://localhost:5000/api/notes
+### Update a note
+PUT http://localhost:5000/api/notes/6b1fbee0fa2b952300f2d110
+Content-Type: application/json
+
+{
+  "title": "Edited title"
+}
+
+### Delete a note
+DELETE http://localhost:5000/api/notes/6b1fbee0fa2b952300f2d110
