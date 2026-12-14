@@ -108,3 +108,62 @@
   font-size: 0.8rem;
   color: var(--muted);
 }
+.note-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.note-actions button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.note-actions button:hover {
+  opacity: 0.85;
+}
+
+.edit-button {
+  background: #e0e7ff;
+  color: var(--primary);
+}
+
+.delete-button {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.save-button {
+  background: var(--primary);
+  color: white;
+}
+
+.cancel-button {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.note-card.editing {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.note-card.editing input,
+.note-card.editing textarea {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.note-card.editing textarea {
+  min-height: 80px;
+  resize: vertical;
+}
